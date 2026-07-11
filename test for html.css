@@ -1,0 +1,36 @@
+* {box-sizing: border-box;
+        box-align: center;
+      font-family: Arial, sans-serif;}
+      body {
+      background-color: #5bd0ff;
+      background-image: radial-gradient(circle, rgb(5, 193, 106) 2px, transparent 3px);
+      background-size: 40px 40px;
+      background-repeat: repeat;
+      color: white;
+      text-align: center;}
+     h1 {
+      font-size: 50px;
+      color: #ffe5e5;}
+     .weather-card {
+      width: 400px;
+      border: 3px solid white;
+      border-radius: 20px;
+      background-image: linear-gradient(to bottom right, #0080ff, #d5efff);}
+     .weather-icon {
+      font-size: 70px;
+      animation: floatCloud 3s infinite alternate;}
+     #temperature {
+      font-size: 50px;
+      font-weight: bold;
+      color: #fff16e;}
+     .forecast-section {
+      width: 500px;
+      background-image: radial-gradient(circle, white, #00bfff);
+      color: #003366;}
+     .forecast-title {color: blue;}
+           .day {
+      border: 2px solid #4682b4;
+      font-size: 17px;
+      color: #003366;}
+      h2, h3 {
+      color: white;}
